@@ -25,3 +25,4 @@ else:
 <img width="332" height="200" alt="image" src="https://github.com/user-attachments/assets/c70a3c0c-09cf-41dc-bec6-2fe993f4073e" />
 
 ## Result
+Thus, the Python program to read a string from the user and display it using input() and print() statements was successfully executed and verified.
