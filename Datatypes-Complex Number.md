@@ -26,3 +26,4 @@ print(x.imag)
 <img width="232" height="210" alt="image" src="https://github.com/user-attachments/assets/215f6e05-ebd2-4fba-9ec7-645e3e74b249" />
 
 ## Result
+Thus, the Python program to read a string from the user and display it using input() and print() statements was successfully executed and verified.
