@@ -16,3 +16,4 @@ print('a')
 <img width="152" height="110" alt="image" src="https://github.com/user-attachments/assets/b05892f4-7e4a-4174-8b81-67295449ce3d" />
 
 ## Result
+Thus, the Python program to read a string from the user and display it using input() and print() statements was successfully executed and verified.
