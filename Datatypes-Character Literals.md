@@ -8,7 +8,11 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 2. Print the character `'a'`.
 
 ## 🧾 Program
-
+```
+print('T')
+print('a')
+```
 ## Output
+<img width="152" height="110" alt="image" src="https://github.com/user-attachments/assets/b05892f4-7e4a-4174-8b81-67295449ce3d" />
 
 ## Result
