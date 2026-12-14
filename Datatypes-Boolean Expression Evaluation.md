@@ -30,3 +30,4 @@ print("d:", d)
 <img width="240" height="170" alt="image" src="https://github.com/user-attachments/assets/2e6fa367-3068-439f-8f3a-9c6d1748bfd7" />
 
 ## Result
+Thus, the Python program to read a string from the user and display it using input() and print() statements was successfully executed and verified.
